@@ -18,7 +18,7 @@ window.SITE_CONFIG = {
   // ⚠️ SUBSTITUA AQUI pelos seus links reais de convite!
   links: {
     whatsappGroup: "https://chat.whatsapp.com/SEU_LINK_DE_CONVITE_WHATSAPP",
-    telegramGroup: "https://t.me/SEU_CANAL_TELEGRAM",
+    telegramGroup: "https://t.me/+FKXy7b0UdFc3Njcx",
   },
 
   // Estação ativa no momento: "verao" | "inverno" | "meia-estacao"
