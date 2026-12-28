@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clima Certo — Ofertas de Conforto Térmico no Mercado Livre</title>
+    <meta
+      name="description"
+      content="Curadoria de ventiladores, climatizadores, itens para carro e pets com boa avaliação e Entrega Full no Mercado Livre. Alivie o calor sem gastar muito."
+    />
+    <meta name="theme-color" content="#0E7490" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Clima Certo — Ofertas de Conforto Térmico no Mercado Livre"
+    />
+    <meta
+      property="og:description"
+      content="Produtos bem avaliados e com entrega rápida (Full) para aliviar o calor no quarto, rua, carro e pets."
+    />
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+
+    <!-- Google Fonts: Plus Jakarta Sans (títulos/preços) + Inter (leitura) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind CSS CDN (sem necessidade de build; pronto para Vercel ou uso direto) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                50: "#ECFEFF",
+                100: "#CFFAFE",
+                200: "#A5F3FC",
+                500: "#06B6D4",
+                600: "#0891B2",
+                700: "#0E7490",
+                800: "#155E75",
+                900: "#164E63",
+              },
+              cta: {
+                50: "#FFF7ED",
+                100: "#FFEDD5",
+                500: "#F97316",
+                600: "#D9480F",
+                700: "#C2410C",
+              },
+            },
+            fontFamily: {
+              display: ["'Plus Jakarta Sans'", "Inter", "system-ui", "sans-serif"],
+              sans: ["Inter", "system-ui", "sans-serif"],
+            },
+            boxShadow: {
+              card: "0 1px 2px rgba(15, 23, 42, 0.04), 0 6px 20px -12px rgba(15, 23, 42, 0.08)",
+              "card-hover":
+                "0 4px 12px -2px rgba(14, 116, 144, 0.08), 0 14px 28px -12px rgba(15, 23, 42, 0.14)",
+            },
+          },
+        },
+      };
+    </script>
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body class="min-h-screen flex flex-col antialiased selection:bg-brand-100 selection:text-brand-900">
+    <!-- Link de acessibilidade para pular direto ao catálogo -->
+    <a
+      href="#vitrine"
+      class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:rounded-lg focus:bg-brand-700 focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white"
+    >
+      Ir para as ofertas
+    </a>
+
+    <!-- ================================================================
+         1. TOPBAR / BARRA DE AVISO DISCRETA
+         ================================================================ -->
+    <div class="bg-brand-900 text-brand-50">
+      <div class="mx-auto flex max-w-7xl items-center justify-center gap-2 px-3 py-1.5 text-center text-[11px] font-medium tracking-wide sm:text-xs">
+        <span
+          class="inline-flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-emerald-400/20 text-emerald-300"
+          aria-hidden="true"
+        >
+          <svg class="h-2.5 w-2.5" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z" />
+          </svg>
+        </span>
+        <span id="topbar-text">Ofertas verificadas com entrega rápida (Full) no Mercado Livre</span>
+      </div>
+    </div>
+
+    <!-- ================================================================
+         2. HEADER SIMPLES
+         ================================================================ -->
+    <header class="sticky top-0 z-40 border-b border-slate-200/80 bg-white/95 backdrop-blur-md">
+      <div class="mx-auto flex h-14 max-w-7xl items-center justify-between gap-3 px-4 sm:h-16 sm:px-6 lg:px-8">
+        <!-- Marca -->
+        <a
+          href="#topo"
+          class="group flex items-center gap-2.5 rounded-lg py-1 pr-2 transition-opacity hover:opacity-90"
+          aria-label="Clima Certo — Voltar ao início"
+        >
+          <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-brand-700 text-white shadow-sm sm:h-9 sm:w-9">
+            <svg class="h-4.5 w-4.5 sm:h-5 sm:w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 10c2-2 4-2 6 0s4 2 6 0 4-1 4-1" />
+              <path d="M3 15c2-2 4-2 6 0s4 2 6 0 4-1 4-1" />
+              <circle cx="18" cy="6" r="2.2" fill="#FB923C" stroke="none" />
+            </svg>
+          </span>
+          <div class="leading-none">
+            <span id="brand-name" class="font-display block text-base font-extrabold tracking-tight text-slate-900 sm:text-lg">
+              Clima Certo
+            </span>
+            <span class="hidden text-[10px] font-medium text-slate-500 sm:block">
+              Achados de conforto térmico
+            </span>
+          </div>
+        </a>
+
+        <!-- Menu enxuto Desktop -->
+        <nav class="hidden items-center gap-1 md:flex" aria-label="Categorias principais">
+          <button
+            type="button"
+            data-nav-category="quarto-escritorio"
+            class="rounded-lg px-3 py-2 text-sm font-medium text-slate-600 transition-colors hover:bg-brand-50 hover:text-brand-800"
+          >
+            Quarto
+          </button>
+          <button
+            type="button"
+            data-nav-category="rua-carro"
+            class="rounded-lg px-3 py-2 text-sm font-medium text-slate-600 transition-colors hover:bg-brand-50 hover:text-brand-800"
+          >
+            Rua &amp; Lazer
+          </button>
+          <button
+            type="button"
+            data-nav-category="pets"
+            class="rounded-lg px-3 py-2 text-sm font-medium text-slate-600 transition-colors hover:bg-brand-50 hover:text-brand-800"
+          >
+            Pets
+          </button>
+          <button
+            type="button"
+            data-nav-budget="ate-100"
+            class="ml-1 inline-flex items-center gap-1.5 rounded-full bg-cta-50 px-3.5 py-1.5 text-sm font-semibold text-cta-700 ring-1 ring-cta-500/20 transition-colors hover:bg-cta-100"
+          >
+            <span>Até R$ 100</span>
+          </button>
+        </nav>
+
+        <!-- Ação rápida Mobile + botão menu -->
+        <div class="flex items-center gap-2 md:hidden">
+          <button
+            type="button"
+            data-nav-budget="ate-100"
+            class="inline-flex items-center rounded-full bg-cta-50 px-3 py-1.5 text-xs font-bold text-cta-700 ring-1 ring-cta-500/20 transition-colors active:bg-cta-100"
+          >
+            Até R$ 100
+          </button>
+          <button
+            type="button"
+            id="mobile-menu-btn"
+            class="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-slate-200 text-slate-700 transition-colors hover:bg-slate-50"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            aria-label="Abrir menu de categorias"
+          >
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <path d="M4 7h16M4 12h16M4 17h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Menu dropdown Mobile -->
+      <nav
+        id="mobile-menu"
+        class="hidden border-t border-slate-100 bg-white px-4 pb-3 pt-2 shadow-sm md:hidden"
+        aria-label="Menu mobile de categorias"
+      >
+        <div class="grid grid-cols-2 gap-2">
+          <button
+            type="button"
+            data-nav-category="quarto-escritorio"
+            class="rounded-xl bg-slate-50 px-3 py-2.5 text-left text-sm font-medium text-slate-700 transition-colors active:bg-brand-50 active:text-brand-800"
+          >
+            Quarto &amp; Escritório
+          </button>
+          <button
+            type="button"
+            data-nav-category="rua-carro"
+            class="rounded-xl bg-slate-50 px-3 py-2.5 text-left text-sm font-medium text-slate-700 transition-colors active:bg-brand-50 active:text-brand-800"
+          >
+            Rua, Carro &amp; Lazer
+          </button>
+          <button
+            type="button"
+            data-nav-category="pets"
+            class="rounded-xl bg-slate-50 px-3 py-2.5 text-left text-sm font-medium text-slate-700 transition-colors active:bg-brand-50 active:text-brand-800"
+          >
+            Pets
+          </button>
+          <a
+            href="#comparativo"
+            class="mobile-menu-link rounded-xl bg-slate-50 px-3 py-2.5 text-left text-sm font-medium text-slate-700 transition-colors active:bg-brand-50 active:text-brand-800"
+          >
+            Comparativo
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="topo" class="flex-1">
+      <!-- ================================================================
+           3. HERO SECTION COMPACTA (FOCO TOTAL EM MOBILE / ABOVE THE FOLD)
+           ================================================================ -->
+      <section class="relative overflow-hidden border-b border-slate-200/70 bg-gradient-to-b from-brand-50/90 via-white to-white">
+        <!-- Detalhe sutil de frescor (sem poluir o visual) -->
+        <div
+          class="pointer-events-none absolute -right-24 -top-24 h-64 w-64 rounded-full bg-brand-200/35 blur-3xl sm:h-80 sm:w-80"
+          aria-hidden="true"
+        ></div>
+        <div
+          class="pointer-events-none absolute -left-24 bottom-0 h-48 w-48 rounded-full bg-orange-100/50 blur-3xl"
+          aria-hidden="true"
+        ></div>
+
+        <div class="relative mx-auto max-w-7xl px-4 pb-4 pt-5 sm:px-6 sm:pb-7 sm:pt-9 lg:px-8 lg:pb-8 lg:pt-11">
+          <div class="max-w-2xl">
+            <div class="mb-2.5 inline-flex items-center gap-1.5 rounded-full bg-white px-2.5 py-1 text-[11px] font-semibold text-brand-800 shadow-sm ring-1 ring-brand-200/80 sm:mb-3 sm:text-xs">
+              <span class="h-1.5 w-1.5 rounded-full bg-emerald-500" aria-hidden="true"></span>
+              <span id="season-badge">Verão · Seleção atualizada hoje</span>
+            </div>
+
+            <h1
+              id="hero-title"
+              class="font-display text-[1.6rem] font-extrabold leading-[1.15] tracking-tight text-slate-900 sm:text-4xl lg:text-[2.65rem]"
+            >
+              Alivie o calor extremo sem estourar o bolso.
+            </h1>
+
+            <p
+              id="hero-subtitle"
+              class="mt-2 max-w-xl text-[13.5px] leading-relaxed text-slate-600 sm:mt-3 sm:text-base"
+            >
+              Curadoria direta com produtos bem avaliados, envio rápido Full e o melhor custo-benefício para quarto, rua, carro e pets.
+            </p>
+
+            <!-- Botões Hero (compactos no mobile para deixar filtros visíveis acima da dobra) -->
+            <div class="mt-3.5 flex flex-wrap items-center gap-2 sm:mt-5 sm:gap-3">
+              <button
+                type="button"
+                id="hero-primary-cta"
+                data-nav-budget="ate-100"
+                class="inline-flex items-center justify-center gap-2 rounded-xl bg-cta-600 px-4 py-2.5 text-[13px] font-bold text-white shadow-sm transition-all hover:bg-cta-700 hover:shadow active:scale-[0.98] sm:px-5 sm:py-3 sm:text-sm"
+              >
+                <span id="hero-primary-label">Ver alívio até R$ 100</span>
+                <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+              </button>
+
+              <a
+                id="hero-whatsapp-cta"
+                href="https://chat.whatsapp.com/SEU_LINK_DE_CONVITE_WHATSAPP"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center gap-2 rounded-xl border border-brand-200 bg-white px-3.5 py-2.5 text-[13px] font-semibold text-brand-800 transition-all hover:border-brand-300 hover:bg-brand-50 active:scale-[0.98] sm:px-4 sm:py-3 sm:text-sm"
+              >
+                <svg class="h-4 w-4 shrink-0 text-emerald-600" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.04 2a9.9 9.9 0 0 0-8.44 15.1L2 22l5.06-1.53A9.9 9.9 0 1 0 12.04 2zm0 18.02a8.08 8.08 0 0 1-4.12-1.13l-.3-.18-3 .91.93-2.93-.2-.3A8.1 8.1 0 1 1 12.04 20.02zm4.45-6.06c-.24-.12-1.44-.71-1.66-.79-.22-.08-.39-.12-.55.12-.16.24-.63.79-.77.95-.14.16-.28.18-.52.06a6.62 6.62 0 0 1-1.95-1.2 7.36 7.36 0 0 1-1.35-1.68c-.14-.24-.01-.37.1-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.55-1.32-.75-1.8-.2-.47-.4-.41-.55-.42h-.47c-.16 0-.42.06-.64.3-.22.24-.85.83-.85 2.02s.87 2.34.99 2.5c.12.16 1.71 2.61 4.14 3.66.58.25 1.03.4 1.38.51.58.18 1.1.16 1.52.1.46-.07 1.44-.59 1.64-1.16.2-.57.2-1.05.14-1.16-.06-.1-.22-.16-.46-.28z" />
+                </svg>
+                <span id="hero-secondary-label">Grupo de ofertas</span>
+              </a>
+            </div>
+
+            <!-- Selos rápidos de confiança (escondidos em telas bem curtas para manter filtros visíveis) -->
+            <div class="mt-3 hidden items-center gap-4 text-xs text-slate-500 sm:flex">
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-brand-700" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                Nota mínima 4.5★
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-emerald-600" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z" />
+                </svg>
+                Prioridade Entrega Full
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-brand-700" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                Links oficiais Mercado Livre
+              </span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           4. FILTROS RÁPIDOS POR FAIXA DE BOLSO (DESTAQUE PRINCIPAL)
+           ================================================================ -->
+      <section
+        id="vitrine"
+        class="scroll-mt-14 sm:scroll-mt-16"
+        aria-label="Filtros e vitrine de ofertas"
+      >
+        <div
+          id="filter-dock"
+          class="sticky top-14 z-30 border-b border-slate-200/80 bg-white/95 backdrop-blur-md transition-shadow sm:top-16"
+        >
+          <div class="mx-auto max-w-7xl px-4 py-2.5 sm:px-6 sm:py-3.5 lg:px-8">
+            <div class="mb-1.5 flex items-center justify-between gap-2 sm:mb-2">
+              <p class="font-display text-[11px] font-bold uppercase tracking-wider text-slate-500 sm:text-xs">
+                Escolha sua faixa de bolso
+              </p>
+              <button
+                type="button"
+                id="reset-filters-inline"
+                class="hidden text-[11px] font-semibold text-brand-700 transition-colors hover:text-brand-900 sm:text-xs"
+              >
+                Limpar filtros
+              </button>
+            </div>
+
+            <!-- Botões/Abas de filtro de preço (renderizados via JS a partir de config.js) -->
+            <div
+              id="budget-filters"
+              class="no-scrollbar -mx-4 flex gap-2 overflow-x-auto px-4 pb-0.5 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0"
+              role="tablist"
+              aria-label="Filtrar produtos por faixa de preço"
+            ></div>
+          </div>
+        </div>
+
+        <!-- ================================================================
+             5. CATEGORIAS POR AMBIENTE / USO (PILLS/CARDS COM SCROLL NO MOBILE)
+             ================================================================ -->
+        <div class="mx-auto max-w-7xl px-4 pt-3.5 sm:px-6 sm:pt-5 lg:px-8">
+          <div class="mb-2 flex items-center justify-between gap-3">
+            <h2 class="font-display text-sm font-bold text-slate-900 sm:text-base">
+              Filtrar por ambiente ou uso
+            </h2>
+            <div class="flex items-center gap-2">
+              <span id="results-count" class="text-xs font-medium text-slate-500">
+                12 ofertas
+              </span>
+              <span class="hidden h-3 w-px bg-slate-200 sm:inline-block" aria-hidden="true"></span>
+              <label for="sort-select" class="sr-only">Ordenar produtos</label>
+              <select
+                id="sort-select"
+                class="hidden rounded-lg border border-slate-200 bg-white py-1 pl-2.5 pr-7 text-xs font-medium text-slate-700 transition-colors hover:border-slate-300 sm:inline-block"
+              >
+                <option value="featured">Destaques</option>
+                <option value="price-asc">Menor preço</option>
+                <option value="rating-desc">Melhor avaliação</option>
+                <option value="discount-desc">Maior desconto</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Pills horizontais no mobile / grid de cards compactos no desktop -->
+          <div
+            id="category-filters"
+            class="no-scrollbar -mx-4 flex gap-2.5 overflow-x-auto px-4 pb-1 sm:mx-0 sm:grid sm:grid-cols-2 sm:overflow-visible sm:px-0 lg:grid-cols-4"
+            role="group"
+            aria-label="Filtrar produtos por ambiente"
+          ></div>
+
+          <!-- Banner de filtro ativo do comparativo (ex.: apenas Ventiladores ou Climatizadores) -->
+          <div
+            id="compare-filter-banner"
+            class="mt-3 hidden items-center justify-between gap-3 rounded-xl border border-brand-200 bg-brand-50 px-3.5 py-2 text-xs text-brand-900 sm:text-sm"
+          >
+            <span id="compare-filter-label" class="font-medium"></span>
+            <button
+              type="button"
+              id="clear-compare-filter"
+              class="shrink-0 font-bold text-brand-700 underline underline-offset-2 hover:text-brand-900"
+            >
+              Mostrar todos
+            </button>
+          </div>
+
+          <!-- Seletor de ordenação compacto no mobile -->
+          <div class="mt-2.5 flex items-center justify-end sm:hidden">
+            <label for="sort-select-mobile" class="mr-2 text-[11px] font-medium text-slate-500">
+              Ordenar:
+            </label>
+            <select
+              id="sort-select-mobile"
+              class="rounded-lg border border-slate-200 bg-white px-2.5 py-1 text-xs font-medium text-slate-700"
+            >
+              <option value="featured">Destaques</option>
+              <option value="price-asc">Menor preço</option>
+              <option value="rating-desc">Melhor avaliação</option>
+              <option value="discount-desc">Maior desconto</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- ================================================================
+             6. VITRINE DE PRODUTOS (2 COL MOBILE · 3 COL TABLET · 4 COL DESKTOP)
+             ================================================================ -->
+        <div class="mx-auto max-w-7xl px-3 pb-10 pt-3.5 sm:px-6 sm:pb-14 sm:pt-5 lg:px-8">
+          <div
+            id="products-grid"
+            class="grid grid-cols-2 gap-2.5 sm:gap-4 md:grid-cols-3 lg:gap-5 xl:grid-cols-4"
+            aria-live="polite"
+          ></div>
+
+          <!-- Estado vazio caso filtros não retornem resultados -->
+          <div
+            id="empty-state"
+            class="hidden rounded-2xl border border-dashed border-slate-300 bg-white px-6 py-12 text-center"
+          >
+            <div class="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-2xl bg-brand-50 text-brand-700">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <circle cx="11" cy="11" r="7" />
+                <path d="M21 21l-4.35-4.35" />
+              </svg>
+            </div>
+            <h3 class="font-display text-base font-bold text-slate-900">
+              Nenhuma oferta nessa combinação
+            </h3>
+            <p class="mx-auto mt-1 max-w-sm text-sm text-slate-500">
+              Tente escolher outra faixa de preço ou volte para ver todos os produtos selecionados.
+            </p>
+            <button
+              type="button"
+              id="empty-reset-btn"
+              class="mt-4 inline-flex items-center rounded-xl bg-brand-700 px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-brand-800"
+            >
+              Ver todas as ofertas
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           7. SEÇÃO DE COMPARATIVO RÁPIDO (CLIMATIZADOR VS. VENTILADOR TURBO)
+           ================================================================ -->
+      <section
+        id="comparativo"
+        class="scroll-mt-20 border-y border-slate-200/80 bg-white py-10 sm:py-14"
+        aria-labelledby="comparativo-titulo"
+      >
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="mx-auto max-w-2xl text-center">
+            <span class="inline-flex items-center rounded-full bg-brand-50 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-brand-800 ring-1 ring-brand-200/70">
+              Guia rápido de compra
+            </span>
+            <h2
+              id="comparativo-titulo"
+              class="font-display mt-2.5 text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl"
+            >
+              Ar-Condicionado Portátil vs. Ventilador Turbo
+            </h2>
+            <p class="mt-2 text-sm text-slate-600 sm:text-base">
+              Em dúvida sobre qual refresca mais no seu ambiente? Compare em 10 segundos antes de clicar.
+            </p>
+          </div>
+
+          <div class="mt-7 grid gap-4 md:grid-cols-2 md:gap-6">
+            <!-- Coluna 1: Ventilador Turbo -->
+            <article class="flex flex-col rounded-2xl border border-slate-200 bg-slate-50/70 p-5 transition-shadow hover:shadow-card sm:p-6">
+              <div class="flex items-start justify-between gap-3">
+                <div class="flex items-center gap-3">
+                  <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-700 text-white">
+                    <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M12 12c-2-2.67-4-4-6-4a4 4 0 1 0 0 8c2 0 4-1.33 6-4zm0 0c2 2.67 4 4 6 4a4 4 0 0 0 0-8c-2 0-4 1.33-6 4z" />
+                      <circle cx="12" cy="12" r="2" fill="currentColor" />
+                    </svg>
+                  </span>
+                  <div>
+                    <h3 class="font-display text-lg font-extrabold text-slate-900">
+                      Ventilador Turbo
+                    </h3>
+                    <p class="text-xs font-medium text-slate-500">
+                      Fluxo forte e imediato · Baixo consumo
+                    </p>
+                  </div>
+                </div>
+                <span class="shrink-0 rounded-full bg-white px-2.5 py-1 text-[11px] font-bold text-slate-700 ring-1 ring-slate-200">
+                  A partir de R$ 36,89
+                </span>
+              </div>
+
+              <div class="mt-5 grid gap-4 sm:grid-cols-2">
+                <div>
+                  <h4 class="text-xs font-bold uppercase tracking-wider text-emerald-700">
+                    Prós
+                  </h4>
+                  <ul class="mt-2 space-y-1.5 text-sm text-slate-700">
+                    <li class="flex items-start gap-2">
+                      <span class="mt-0.5 text-emerald-600" aria-hidden="true">✓</span>
+                      <span>Funciona bem mesmo em dias úmidos</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <span class="mt-0.5 text-emerald-600" aria-hidden="true">✓</span>
+                      <span>Zero manutenção (não precisa água)</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <span class="mt-0.5 text-emerald-600" aria-hidden="true">✓</span>
+                      <span>Mais barato e econômico na conta</span>
+                    </li>
+                  </ul>
+                </div>
+
+                <div>
+                  <h4 class="text-xs font-bold uppercase tracking-wider text-amber-700">
+                    Contras
+                  </h4>
+                  <ul class="mt-2 space-y-1.5 text-sm text-slate-600">
+                    <li class="flex items-start gap-2">
+                      <span class="mt-0.5 text-amber-600" aria-hidden="true">•</span>
+                      <span>Não baixa a temperatura do quarto</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <span class="mt-0.5 text-amber-600" aria-hidden="true">•</span>
+                      <span>Em calor extremo, circula ar morno</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="mt-5 rounded-xl bg-white px-4 py-3 text-xs leading-relaxed text-slate-700 ring-1 ring-slate-200/80 sm:text-[13px]">
+                <strong class="text-slate-900">Escolha se:</strong> você mora em região úmida, quer sensação imediata de vento forte ou busca a opção mais econômica e prática.
+              </div>
+
+              <div class="mt-5 pt-1">
+                <button
+                  type="button"
+                  data-compare-filter="ventilador"
+                  class="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-brand-700 px-4 py-3 text-sm font-bold text-white transition-all hover:bg-brand-800 active:scale-[0.99]"
+                >
+                  <span>Ver opções de Ventilador</span>
+                  <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14M13 6l6 6-6 6" />
+                  </svg>
+                </button>
+              </div>
+            </article>
+
+            <!-- Coluna 2: Ar-Condicionado Portátil -->
+            <article class="flex flex-col rounded-2xl border border-brand-200 bg-brand-50/45 p-5 transition-shadow hover:shadow-card sm:p-6">
+              <div class="flex items-start justify-between gap-3">
+                <div class="flex items-center gap-3">
+                  <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-cta-600 text-white">
+                    <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93L4.93 19.07" />
+                    </svg>
+                  </span>
+                  <div>
+                    <h3 class="font-display text-lg font-extrabold text-slate-900">
+                      Ar-Condicionado Portátil
+                    </h3>
+                    <p class="text-xs font-medium text-slate-500">
+                      Gela o ambiente de verdade · Sem obra
+                    </p>
+                  </div>
+                </div>
+                <span class="shrink-0 rounded-full bg-white px-2.5 py-1 text-[11px] font-bold text-brand-800 ring-1 ring-brand-200">
+                  R$ 2.431,90
+                </span>
+              </div>
+
+              <div class="mt-5 grid gap-4 sm:grid-cols-2">
+                <div>
+                  <h4 class="text-xs font-bold uppercase tracking-wider text-emerald-700">
+                    Prós
+                  </h4>
+                  <ul class="mt-2 space-y-1.5 text-sm text-slate-700">
+                    <li class="flex items-start gap-2">
+                      <span class="mt-0.5 text-emerald-600" aria-hidden="true">✓</span>
+                      <span>Reduz a temperatura real do quarto</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <span class="mt-0.5 text-emerald-600" aria-hidden="true">✓</span>
+                      <span>Não precisa quebrar parede (ideal aluguel)</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <span class="mt-0.5 text-emerald-600" aria-hidden="true">✓</span>
+                      <span>Funciona bem mesmo em dias muito quentes</span>
+                    </li>
+                  </ul>
+                </div>
+
+                <div>
+                  <h4 class="text-xs font-bold uppercase tracking-wider text-amber-700">
+                    Contras
+                  </h4>
+                  <ul class="mt-2 space-y-1.5 text-sm text-slate-600">
+                    <li class="flex items-start gap-2">
+                      <span class="mt-0.5 text-amber-600" aria-hidden="true">•</span>
+                      <span>Investimento e consumo bem maiores</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <span class="mt-0.5 text-amber-600" aria-hidden="true">•</span>
+                      <span>Precisa de duto de saída perto da janela</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="mt-5 rounded-xl bg-white px-4 py-3 text-xs leading-relaxed text-slate-700 ring-1 ring-brand-200/80 sm:text-[13px]">
+                <strong class="text-slate-900">Escolha se:</strong> você quer realmente gelar o ambiente em dias de calor extremo, mora de aluguel ou não quer instalar split.
+              </div>
+
+              <div class="mt-5 pt-1">
+                <button
+                  type="button"
+                  data-compare-filter="ar-portatil"
+                  class="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-cta-600 px-4 py-3 text-sm font-bold text-white transition-all hover:bg-cta-700 active:scale-[0.99]"
+                >
+                  <span>Ver Ar-Condicionado Portátil</span>
+                  <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14M13 6l6 6-6 6" />
+                  </svg>
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           8. CTA PARA GRUPO DE OFERTAS (WHATSAPP & TELEGRAM)
+           ================================================================ -->
+      <section class="mx-auto max-w-7xl px-4 py-10 sm:px-6 sm:py-14 lg:px-8" aria-labelledby="grupo-titulo">
+        <div class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-brand-900 via-brand-800 to-slate-900 px-5 py-8 text-white shadow-lg sm:px-10 sm:py-12">
+          <div
+            class="pointer-events-none absolute -right-16 -top-16 h-56 w-56 rounded-full bg-brand-400/20 blur-3xl"
+            aria-hidden="true"
+          ></div>
+          <div
+            class="pointer-events-none absolute -bottom-20 left-10 h-56 w-56 rounded-full bg-cta-500/20 blur-3xl"
+            aria-hidden="true"
+          ></div>
+
+          <div class="relative flex flex-col items-start justify-between gap-6 lg:flex-row lg:items-center">
+            <div class="max-w-xl">
+              <span class="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1 text-[11px] font-semibold text-brand-100 ring-1 ring-white/15">
+                <span class="h-1.5 w-1.5 rounded-full bg-emerald-400" aria-hidden="true"></span>
+                100% gratuito · Sem spam · Saia quando quiser
+              </span>
+              <h2
+                id="grupo-titulo"
+                class="font-display mt-3 text-2xl font-extrabold leading-tight tracking-tight sm:text-3xl"
+              >
+                Receba os melhores achados antes que o estoque acabe.
+              </h2>
+              <p class="mt-2.5 text-sm leading-relaxed text-brand-100/90 sm:text-base">
+                Todos os dias garimpamos quedas reais de preço em ventiladores, climatizadores, itens térmicos e utilidades com Entrega Full — direto no seu celular.
+              </p>
+            </div>
+
+            <div class="flex w-full flex-col gap-2.5 sm:w-auto sm:flex-row">
+              <a
+                id="banner-whatsapp-cta"
+                href="https://chat.whatsapp.com/SEU_LINK_DE_CONVITE_WHATSAPP"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center gap-2.5 rounded-xl bg-emerald-500 px-5 py-3.5 text-sm font-bold text-slate-950 shadow-sm transition-all hover:bg-emerald-400 active:scale-[0.98]"
+              >
+                <svg class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.04 2a9.9 9.9 0 0 0-8.44 15.1L2 22l5.06-1.53A9.9 9.9 0 1 0 12.04 2zm0 18.02a8.08 8.08 0 0 1-4.12-1.13l-.3-.18-3 .91.93-2.93-.2-.3A8.1 8.1 0 1 1 12.04 20.02zm4.45-6.06c-.24-.12-1.44-.71-1.66-.79-.22-.08-.39-.12-.55.12-.16.24-.63.79-.77.95-.14.16-.28.18-.52.06a6.62 6.62 0 0 1-1.95-1.2 7.36 7.36 0 0 1-1.35-1.68c-.14-.24-.01-.37.1-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.55-1.32-.75-1.8-.2-.47-.4-.41-.55-.42h-.47c-.16 0-.42.06-.64.3-.22.24-.85.83-.85 2.02s.87 2.34.99 2.5c.12.16 1.71 2.61 4.14 3.66.58.25 1.03.4 1.38.51.58.18 1.1.16 1.52.1.46-.07 1.44-.59 1.64-1.16.2-.57.2-1.05.14-1.16-.06-.1-.22-.16-.46-.28z" />
+                </svg>
+                <span>Entrar no WhatsApp</span>
+              </a>
+
+              <a
+                id="banner-telegram-cta"
+                href="https://t.me/SEU_CANAL_TELEGRAM"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center gap-2 rounded-xl border border-white/25 bg-white/10 px-5 py-3.5 text-sm font-semibold text-white transition-all hover:bg-white/20 active:scale-[0.98]"
+              >
+                <svg class="h-4.5 w-4.5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z" />
+                </svg>
+                <span>Canal no Telegram</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================================================================
+         9. FOOTER MINIMALISTA COM AVISO TRANSPARENTE DE AFILIADOS
+         ================================================================ -->
+    <footer class="border-t border-slate-200 bg-white">
+      <div class="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
+        <div class="flex flex-col justify-between gap-6 sm:flex-row sm:items-start">
+          <div class="max-w-lg">
+            <div class="flex items-center gap-2">
+              <span class="flex h-7 w-7 items-center justify-center rounded-lg bg-brand-700 text-white">
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+                  <path d="M4 10c2-2 4-2 6 0s4 2 6 0 4-1 4-1" />
+                  <path d="M3 15c2-2 4-2 6 0s4 2 6 0 4-1 4-1" />
+                </svg>
+              </span>
+              <span id="footer-brand-name" class="font-display text-sm font-extrabold text-slate-900">
+                Clima Certo
+              </span>
+            </div>
+            <p class="mt-3 text-xs leading-relaxed text-slate-500">
+              <strong class="font-semibold text-slate-700">Aviso de transparência:</strong>
+              Este site participa do Programa de Afiliados do Mercado Livre. Ao clicar em um produto e concluir a compra, podemos receber uma comissão sem nenhum custo extra para você. Os preços, cupons, condições de frete Full e estoques exibidos aqui são referenciais e podem sofrer alteração a qualquer momento diretamente na plataforma.
+            </p>
+          </div>
+
+          <div class="flex shrink-0 flex-wrap gap-x-5 gap-y-2 text-xs font-medium text-slate-600">
+            <button type="button" data-nav-category="quarto-escritorio" class="hover:text-brand-800">
+              Quarto &amp; Escritório
+            </button>
+            <button type="button" data-nav-category="rua-carro" class="hover:text-brand-800">
+              Rua, Carro &amp; Lazer
+            </button>
+            <button type="button" data-nav-category="pets" class="hover:text-brand-800">
+              Pets
+            </button>
+            <a href="#comparativo" class="hover:text-brand-800">
+              Comparativo
+            </a>
+          </div>
+        </div>
+
+        <div class="mt-6 flex flex-col items-start justify-between gap-2 border-t border-slate-100 pt-4 text-[11px] text-slate-400 sm:flex-row sm:items-center">
+          <p>
+            © <span id="current-year"></span> <span id="footer-copy-brand">Clima Certo</span>. Todos os direitos reservados.
+          </p>
+          <p>Estrutura pronta para adaptação sazonal (Verão · Inverno).</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scripts (ordem importa: config -> dados -> lógica da vitrine) -->
+    <script src="config.js"></script>
+    <script src="products.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

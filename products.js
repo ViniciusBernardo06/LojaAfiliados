@@ -1,0 +1,252 @@
+/**
+ * ============================================================================
+ * CATÁLOGO DE PRODUTOS — CLIMA CERTO (LINKS REAIS MERCADO LIVRE)
+ * ============================================================================
+ * Dados coletados diretamente dos anúncios vinculados aos seus links meli.la.
+ *
+ * ⚠️ LINK IGNORADO (sem produto vinculado):
+ *  - https://meli.la/2G3PEpC redirecionou para a lista vazia do perfil social:
+ *    https://www.mercadolivre.com.br/social/vr20261228130620511/lists
+ *    Assim que vincular um produto ou gerar novo link, basta adicionar abaixo.
+ *
+ * Campos editáveis:
+ *  - affiliateUrl : Seu link oficial meli.la
+ *  - image        : URL oficial da imagem no Mercado Livre (http2.mlstatic.com)
+ *  - price        : Preço atual (ponto decimal)
+ *  - oldPrice     : Preço anterior opcional (ou null)
+ *  - budget       : "ate-100" | "custo-beneficio" | "alta-potencia"
+ *  - category     : "quarto-escritorio" | "rua-carro" | "pets"
+ *  - compareGroup : "ventilador" | "ar-portatil" | null
+ *  - full         : true exibe selo verde "Full"
+ */
+
+window.PRODUCTS_DATA = [
+  {
+    id: "mini-ventilador-portatil-turbo-gelo",
+    title: "Mini Ventilador Portátil Turbo com Gelo 199 Velocidades USB",
+    image:
+      "https://http2.mlstatic.com/D_NQ_NP_2X_978582-MLA123849932411_122026-F.webp",
+    affiliateUrl: "https://meli.la/187yDa5",
+    price: 78.91,
+    oldPrice: 112.73,
+    rating: 4.9,
+    reviewsCount: 2286,
+    full: true,
+    budget: "ate-100",
+    category: "rua-carro",
+    compareGroup: "ventilador",
+    highlightBadge: "Mais vendido",
+    installmentsText: "USB recarregável · 199 velocidades",
+    featured: true,
+    season: "verao",
+  },
+  {
+    id: "caixa-termica-termolar-suv-20l",
+    title: "Caixa Térmica Cooler Termolar SUV 20 Litros com Alça",
+    image:
+      "https://http2.mlstatic.com/D_NQ_NP_2X_733302-MLA99505909882_112025-F.webp",
+    affiliateUrl: "https://meli.la/1igjL81",
+    price: 69.99,
+    oldPrice: 120.0,
+    rating: 4.8,
+    reviewsCount: 35789,
+    full: true,
+    budget: "ate-100",
+    category: "rua-carro",
+    compareGroup: null,
+    highlightBadge: "Top avaliação",
+    installmentsText: "12x R$ 6,89 · Praia, pesca e camping",
+    featured: true,
+    season: "verao",
+  },
+  {
+    id: "cortina-blackout-tecido-grosso-270x180",
+    title: "Cortina Blackout de Tecido Grosso 2,70 × 1,80m (Janela 2m)",
+    image:
+      "https://http2.mlstatic.com/D_NQ_NP_2X_654677-MLB81917785936_012025-F-cortina-janela-2-metros-blackout-de-tecido-grosso-270x180.webp",
+    affiliateUrl: "https://meli.la/1qveCUx",
+    price: 76.61,
+    oldPrice: 105.03,
+    rating: 4.8,
+    reviewsCount: 3331,
+    full: true,
+    budget: "ate-100",
+    category: "quarto-escritorio",
+    compareGroup: null,
+    highlightBadge: "Bloqueia calor",
+    installmentsText: "12x R$ 7,55 · Enviado pelo Full",
+    featured: true,
+    season: "verao",
+  },
+  {
+    id: "ventilador-portatil-dobravel-5-velocidades",
+    title: "Ventilador Portátil Dobrável de Mão e Mesa Turbo 5 Velocidades",
+    image:
+      "https://http2.mlstatic.com/D_NQ_NP_2X_663992-MLB121836841572_122026-F-ventilador-portatil-dobravel-de-mao-turbo-5velocidades-mesa.webp",
+    affiliateUrl: "https://meli.la/2mSt2aQ",
+    price: 36.89,
+    oldPrice: 59.3,
+    rating: 4.6,
+    reviewsCount: 205,
+    full: true,
+    budget: "ate-100",
+    category: "rua-carro",
+    compareGroup: "ventilador",
+    highlightBadge: "Até R$ 40",
+    installmentsText: "Sem fio · Bateria de até 4h",
+    featured: true,
+    season: "verao",
+  },
+  {
+    id: "ventilador-mesa-amvox-50cm-turbo",
+    title: "Ventilador de Mesa Amvox 50cm AMV 4126 Turbo 130W",
+    image:
+      "https://http2.mlstatic.com/D_NQ_NP_2X_796518-MLA99381569638_112025-F.webp",
+    affiliateUrl: "https://meli.la/12cr8UG",
+    price: 259.9,
+    oldPrice: null,
+    rating: 4.7,
+    reviewsCount: 60,
+    full: false,
+    budget: "custo-beneficio",
+    category: "quarto-escritorio",
+    compareGroup: "ventilador",
+    highlightBadge: "Turbo 130W",
+    installmentsText: "6x R$ 43,32 sem juros",
+    featured: true,
+    season: "verao",
+  },
+  {
+    id: "tapete-refrescante-gelado-pet-65x50",
+    title: "Tapete Refrescante Gelado para Cães e Gatos 65 × 50cm",
+    image:
+      "https://http2.mlstatic.com/D_NQ_NP_2X_705531-MLU74180197173_012024-F.webp",
+    affiliateUrl: "https://meli.la/1wZV8jB",
+    price: 149.98,
+    oldPrice: null,
+    rating: 4.6,
+    reviewsCount: 597,
+    full: false,
+    budget: "custo-beneficio",
+    category: "pets",
+    compareGroup: null,
+    highlightBadge: "Favorito Pets",
+    installmentsText: "12x R$ 14,82 · Lavável e impermeável",
+    featured: true,
+    season: "verao",
+  },
+  {
+    id: "britania-ar-condicionado-portatil-prime12fo",
+    title: "Ar-Condicionado Portátil Britânia PRIME12FO Branco",
+    image:
+      "https://http2.mlstatic.com/D_NQ_NP_2X_664640-MLA116998990090_102026-F.webp",
+    affiliateUrl: "https://meli.la/2rCjtAG",
+    price: 2431.9,
+    oldPrice: 2873.76,
+    rating: 5.0,
+    reviewsCount: 5,
+    full: false,
+    budget: "alta-potencia",
+    category: "quarto-escritorio",
+    compareGroup: "ar-portatil",
+    highlightBadge: "Gela de verdade",
+    installmentsText: "ou R$ 2.559,90 em 10x sem juros",
+    featured: true,
+    season: "verao",
+  },
+  {
+    id: "garrafa-termica-hiddra-1200ml",
+    title: "Garrafa Térmica Gigante Hiddra 1200ml (Quente e Fria)",
+    image:
+      "https://http2.mlstatic.com/D_NQ_NP_2X_885338-MLB120592173710_112026-F-garrafa-termica-gigante-hiddra-1200ml-bebidas-quentes-frias.webp",
+    affiliateUrl: "https://meli.la/1XundeL",
+    price: 75.99,
+    oldPrice: null,
+    rating: 4.8,
+    reviewsCount: 579,
+    full: false,
+    budget: "ate-100",
+    category: "rua-carro",
+    compareGroup: null,
+    highlightBadge: "1,2 litro",
+    installmentsText: "3x R$ 25,33 sem juros",
+    featured: false,
+    season: "verao",
+  },
+  {
+    id: "protetor-carro-quebra-sol-retratil",
+    title: "Protetor Solar Retrátil Dobrável para Para-brisa (Prata)",
+    image:
+      "https://http2.mlstatic.com/D_NQ_NP_2X_684070-MLB106454956575_022026-F-protetor-carro-quebra-sol-retratil-dobravel-parabrisa-prata.webp",
+    affiliateUrl: "https://meli.la/2Dfb6pg",
+    price: 35.99,
+    oldPrice: 40.99,
+    rating: 4.8,
+    reviewsCount: 929,
+    full: true,
+    budget: "ate-100",
+    category: "rua-carro",
+    compareGroup: null,
+    highlightBadge: "Mais barato",
+    installmentsText: "Quebra-sol dobrável · Enviado pelo Full",
+    featured: false,
+    season: "verao",
+  },
+  {
+    id: "climatizador-ar-philco-22l-pcl22a",
+    title: "Climatizador de Ar Philco 22L 4 em 1 100W PCL22A",
+    image:
+      "https://http2.mlstatic.com/D_NQ_NP_2X_838875-MLA105817304482_022026-F.webp",
+    affiliateUrl: "https://meli.la/167doVD",
+    price: 745.0,
+    oldPrice: null,
+    rating: 4.7,
+    reviewsCount: 134,
+    full: true,
+    budget: "alta-potencia",
+    category: "quarto-escritorio",
+    compareGroup: null,
+    highlightBadge: "22L · 4 em 1",
+    installmentsText: "100W · Enviado pelo Full",
+    featured: true,
+    season: "verao",
+  },
+  {
+    id: "umidificador-easy-air-18l-multi-hc290",
+    title: "Umidificador Easy Air 1,8L Bivolt Multi Saúde HC290",
+    image:
+      "https://http2.mlstatic.com/D_NQ_NP_2X_725496-MLA93794707776_102025-F.webp",
+    affiliateUrl: "https://meli.la/1jfUjfe",
+    price: 95.9,
+    oldPrice: 139.9,
+    rating: 4.9,
+    reviewsCount: null, // oculta o contador até confirmar a quantidade exata no anúncio
+    full: false,
+    budget: "ate-100",
+    category: "quarto-escritorio",
+    compareGroup: null,
+    highlightBadge: "Até R$ 100",
+    installmentsText: "1,8L · Bivolt · Alivia ar seco",
+    featured: true,
+    season: "verao",
+  },
+  {
+    id: "piscina-inflavel-jilong-avenli-1000l",
+    title: "Piscina Inflável Redonda Jilong Avenli 1000L Azul com Kit Reparo",
+    image:
+      "https://http2.mlstatic.com/D_NQ_NP_2X_867960-MLB121991004990_122026-F.webp",
+    affiliateUrl: "https://meli.la/22x1P9p",
+    price: 145.31,
+    oldPrice: 204.09,
+    rating: 4.5,
+    reviewsCount: 24,
+    full: false,
+    budget: "custo-beneficio",
+    category: "rua-carro",
+    compareGroup: null,
+    highlightBadge: "Quintal & Lazer",
+    installmentsText: "4x R$ 36,33 sem juros",
+    featured: false,
+    season: "verao",
+  },
+];
