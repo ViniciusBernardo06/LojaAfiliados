@@ -4,7 +4,6 @@
  * ============================================================================
  * Edite apenas este arquivo para atualizar:
  *  - Nome da marca e textos institucionais
- *  - Links do grupo de ofertas (WhatsApp e Telegram)
  *  - Estação ativa (pronto para alternar entre Verão, Inverno e Meia-estação!)
  *  - Textos das abas de filtro e barra de aviso
  */
@@ -13,13 +12,6 @@ window.SITE_CONFIG = {
   // Nome placeholder neutro (substitua pelo nome final da sua marca)
   brandName: "Clima Certo",
   brandTagline: "Conforto térmico com preço justo",
-
-  // Links dos grupos gratuitos de ofertas diárias
-  // ⚠️ SUBSTITUA AQUI pelos seus links reais de convite!
-  links: {
-    whatsappGroup: "https://chat.whatsapp.com/SEU_LINK_DE_CONVITE_WHATSAPP",
-    telegramGroup: "https://t.me/+FKXy7b0UdFc3Njcx",
-  },
 
   // Estação ativa no momento: "verao" | "inverno" | "meia-estacao"
   // Para adaptar o site em outra época do ano, basta trocar a chave abaixo
@@ -34,7 +26,6 @@ window.SITE_CONFIG = {
       heroSubtitle:
         "Curadoria direta com produtos bem avaliados, envio rápido Full e o melhor custo-benefício para quarto, rua, carro e pets.",
       primaryCtaLabel: "Ver alívio até R$ 100",
-      secondaryCtaLabel: "Grupo de ofertas (WhatsApp)",
       budgetFilters: [
         { id: "todos", label: "Todos", subtitle: "Vitrine completa" },
         { id: "ate-100", label: "Alívio até R$ 100", subtitle: "Compra rápida" },
@@ -81,7 +72,6 @@ window.SITE_CONFIG = {
       heroSubtitle:
         "Curadoria de aquecedores econômicos, cobertores térmicos e soluções bem avaliadas no Mercado Livre.",
       primaryCtaLabel: "Aquecer até R$ 100",
-      secondaryCtaLabel: "Grupo de ofertas (WhatsApp)",
       budgetFilters: [
         { id: "todos", label: "Todos", subtitle: "Vitrine completa" },
         { id: "ate-100", label: "Conforto até R$ 100", subtitle: "Compra rápida" },

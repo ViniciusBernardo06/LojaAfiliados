@@ -37,10 +37,6 @@
     heroTitle: document.getElementById("hero-title"),
     heroSubtitle: document.getElementById("hero-subtitle"),
     heroPrimaryLabel: document.getElementById("hero-primary-label"),
-    heroSecondaryLabel: document.getElementById("hero-secondary-label"),
-    heroWhatsappCta: document.getElementById("hero-whatsapp-cta"),
-    bannerWhatsappCta: document.getElementById("banner-whatsapp-cta"),
-    bannerTelegramCta: document.getElementById("banner-telegram-cta"),
     budgetFilters: document.getElementById("budget-filters"),
     categoryFilters: document.getElementById("category-filters"),
     productsGrid: document.getElementById("products-grid"),
@@ -117,14 +113,6 @@
     if (els.heroTitle) els.heroTitle.textContent = season.heroTitle;
     if (els.heroSubtitle) els.heroSubtitle.textContent = season.heroSubtitle;
     if (els.heroPrimaryLabel) els.heroPrimaryLabel.textContent = season.primaryCtaLabel;
-    if (els.heroSecondaryLabel) {
-      els.heroSecondaryLabel.textContent =
-        window.innerWidth < 640 ? "Grupo de ofertas" : season.secondaryCtaLabel;
-    }
-
-    if (els.heroWhatsappCta) els.heroWhatsappCta.href = config.links.whatsappGroup;
-    if (els.bannerWhatsappCta) els.bannerWhatsappCta.href = config.links.whatsappGroup;
-    if (els.bannerTelegramCta) els.bannerTelegramCta.href = config.links.telegramGroup;
     if (els.currentYear) els.currentYear.textContent = new Date().getFullYear();
   }
 
@@ -554,14 +542,6 @@
         }
       });
     }
-
-    // Atualiza texto compacto do botão secundário do hero ao redimensionar
-    window.addEventListener("resize", () => {
-      if (els.heroSecondaryLabel) {
-        els.heroSecondaryLabel.textContent =
-          window.innerWidth < 640 ? "Grupo de ofertas" : season.secondaryCtaLabel;
-      }
-    });
   }
 
   // Inicialização
