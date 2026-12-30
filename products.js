@@ -220,7 +220,7 @@ window.PRODUCTS_DATA = [
     price: 95.9,
     oldPrice: 139.9,
     rating: 4.9,
-    reviewsCount: null, // oculta o contador até confirmar a quantidade exata no anúncio
+    reviewsCount: 3069,
     full: false,
     budget: "ate-100",
     category: "quarto-escritorio",
